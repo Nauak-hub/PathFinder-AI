@@ -57,7 +57,7 @@ Não há dependências externas nesta fase. A ativação do ambiente virtual é 
 
 ## Documentação
 
-- [Documento de definição e UML](docs/definicao-projeto.pdf)
+- [Documento de definição e UML](docs/PathFinder_AI_Definicao_Fase_01.pdf)
 - [Diagrama de classes em PlantUML (fonte editável)](docs/diagrama-classes.puml)
 
 ## Resultados da Fase 01
@@ -128,8 +128,6 @@ Cobertura funcional: igualdade e imutabilidade de posições, dimensões, limite
 | Tentar bloquear a origem | `ValueError`: Origem e destino não podem ser bloqueados. |
 
 O último caso representa uma entrada inválida rejeitada corretamente, não uma falha do teste.
-
-O integrante deve conferir os resultados no ambiente local e registrar eventuais diferenças.
 
 ### Limitações atuais
 
