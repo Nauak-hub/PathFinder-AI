@@ -1,0 +1,39 @@
+@startuml
+skinparam classAttributeIconSize 0
+class Position {
+  +row: int
+  +col: int
+}
+class Grid {
+  -rows: int
+  -cols: int
+  -obstacles: set<Position>
+  -start: Position
+  -goal: Position
+  +is_valid(position): bool
+  +neighbors(position): list<Position>
+  +set_start(position)
+  +set_goal(position)
+  +add_obstacle(position)
+}
+abstract class SearchAlgorithm {
+  {abstract} +search(grid: Grid): SearchResult
+}
+class BFS
+class DFS
+class AStar
+class SearchResult {
+  +found: bool
+  +path: list<Position>
+  +explored_count: int
+  +cost: int
+  +elapsed_ms: float
+}
+SearchAlgorithm <|-- BFS
+SearchAlgorithm <|-- DFS
+SearchAlgorithm <|-- AStar
+SearchAlgorithm ..> Grid : recebe
+SearchAlgorithm ..> SearchResult : retorna
+Grid --> Position : utiliza
+SearchResult --> Position : caminho
+@enduml
